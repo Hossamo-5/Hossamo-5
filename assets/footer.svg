@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120">
+<defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#f5a524" stop-opacity=".5"/><stop offset="1" stop-color="#2dd4bf" stop-opacity=".5"/></linearGradient></defs>
+<path fill="url(#a)"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 60 Q250 20 500 60 T1000 60 V120 H0Z;M0 60 Q250 100 500 60 T1000 60 V120 H0Z;M0 60 Q250 20 500 60 T1000 60 V120 H0Z"/></path>
+<path fill="#0a0c11" opacity=".9"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 80 Q250 50 500 80 T1000 80 V120 H0Z;M0 80 Q250 110 500 80 T1000 80 V120 H0Z;M0 80 Q250 50 500 80 T1000 80 V120 H0Z"/></path>
+<text x="500" y="108" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#9aa3b5">حسام حسن · AI Agentic Engineer</text>
+</svg>
