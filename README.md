@@ -19,6 +19,8 @@ I turn repeated manual work into AI agents and workflows that run on their own. 
 | **n8n automation** | Gmail, Google Sheets, Airtable and CRMs wired together, self-hosted with Docker, with error logging and human approval where it matters. |
 | **Systems around them** | Stores and admin dashboards, with the server, deployment and support handled end to end. |
 
+Security-minded delivery: containerized deployments with Docker, and secrets kept out of the code in environment variables.
+
 ## Selected work
 
 **DealScope.** A Telegram bot that tracks product prices on Amazon, Noon and Jumia and alerts on drops, with an admin dashboard and affiliate commission on sales.
